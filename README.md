@@ -3,9 +3,15 @@
 A Magisk module that makes Windows Subsystem for Android (WSA) identify as a desktop device instead of a tablet.
 
 ## Screenshots
-<img width="1346" height="731" alt="Screenshot 2026-12-27 122857" src="https://github.com/user-attachments/assets/a739b5d4-64b6-4ead-943b-b56d8a8d7c4f" />
-<img width="1359" height="738" alt="Screenshot 2026-12-27 114600" src="https://github.com/user-attachments/assets/a80a0213-cfbb-4016-b57e-8af71720cfaa" /> 
-After flashing the module:
+
+<p align="center">
+  <b>After flashing the module</b>
+</p>
+
+<p align="center">
+  <img width="49%" alt="WSA desktop mode, view 1" src="https://github.com/user-attachments/assets/a739b5d4-64b6-4ead-943b-b56d8a8d7c4f" />
+  <img width="49%" alt="WSA desktop mode, view 2" src="https://github.com/user-attachments/assets/a80a0213-cfbb-4016-b57e-8af71720cfaa" />
+</p>
 ## Features
 - Switches WSA from tablet mode to desktop mode
 - Installs through Magisk
